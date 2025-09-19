@@ -1,0 +1,194 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="PENANO_PROFILE.MainPage"
+             >
+
+        <!--static colors and icon size-->
+        <ContentPage.Resources>
+            <Color x:Key="clr-primary900">#0b212f</Color>
+            <Color x:Key="clr-primary800">#1363df</Color>
+
+            <Color x:Key="clr-neutral900">#000000</Color>
+            <Color x:Key="clr-neutral600">#7b7b7b</Color>
+
+            <Color x:Key="clr-neutral100">#e9e9e9</Color>
+            <Color x:Key="clr-neutral50">#ffffff</Color>
+
+            <x:Double x:Key="icon-size">25</x:Double>
+        </ContentPage.Resources>
+        
+
+
+    
+        <!--content container-->
+        <Grid BackgroundColor="{StaticResource clr-primary800}">
+            <Label Text="Profile"
+                   FontFamily="delight-black"
+                   CharacterSpacing="1.4"
+                   FontSize="18"
+                   FontAttributes="Bold"
+                   TextColor="{StaticResource clr-neutral50}"
+                   Margin="20 ,20,0,0"/>
+            <Border BackgroundColor="{StaticResource clr-neutral50}"
+                    Margin="0,200,0,0">
+                
+                <!--to have a smooth top corners from left to right-->
+                <Border.StrokeShape>
+                    <RoundRectangle 
+                        CornerRadius="25,25,0,0" />
+
+                </Border.StrokeShape>
+            </Border>
+
+            <VerticalStackLayout 
+                    Margin="0,200,0,0"
+                    VerticalOptions="Fill"
+                    Padding="20">
+                
+                <!--pfp section-->
+                <Border
+                    BackgroundColor="{StaticResource clr-neutral50}"
+                    HeightRequest="130"
+                    WidthRequest="130"
+                    Margin="0,-90,0,0"
+                    Stroke="{StaticResource clr-neutral900}"
+                    StrokeThickness="2">
+
+                    <Border.StrokeShape>
+                        <RoundRectangle CornerRadius="1000" />
+                    
+                    </Border.StrokeShape>
+
+                    <!--using external img-->
+                    <Image Source="penansnew"/>   
+                </Border>
+
+                <VerticalStackLayout
+                    Margin="0,20,0,0">
+                    <!--using external font-->
+                    <Label Text="Jan Albert Penano"
+                           HorizontalTextAlignment="Center"
+                           FontSize="18"
+                           CharacterSpacing="1.3"
+                           FontAttributes="Bold"
+                           FontFamily="delight-black"
+                           TextColor="Black"
+                           />
+
+                    <Label Text="janalbertpenano@gmail.com"
+                           HorizontalTextAlignment="Center"
+                           FontSize="13"
+                           Margin="0,5,0,0"
+                           TextColor="{StaticResource clr-neutral600}"
+                           FontFamily="delight-regular"/>
+                </VerticalStackLayout>
+
+                <Frame 
+                    Margin="0,35,0,0"
+                    BackgroundColor="{StaticResource clr-neutral100}"
+                    Padding="0">
+                    
+                    <!--using external font icons with glyph code-->
+                    <VerticalStackLayout 
+                        Padding="25,22"
+                        >
+                        <Label Text="Socials: "
+                                FontSize="15"
+                                FontAttributes="Bold"
+                                Margin="0,0,0,20"
+                                FontFamily="delight-bold"
+                                VerticalTextAlignment="Start"/>
+
+                    <HorizontalStackLayout HorizontalOptions="Center" Spacing="20">
+                        <Frame
+                                BackgroundColor="{StaticResource clr-neutral50}"
+                                BorderColor="Transparent"
+                                CornerRadius="10000"
+                                WidthRequest="60"
+                                HeightRequest="60"
+                                Padding="16">
+                            <Image>
+                                <Image.Source>
+                                    <FontImageSource FontFamily="fontello"
+                                        Glyph="&#xf09a;"
+                                        Size="100"
+                                        Color="{StaticResource clr-primary800}"
+                                    />
+                                </Image.Source>
+                            </Image>
+                        </Frame>
+
+
+                        <Frame
+                                BackgroundColor="{StaticResource clr-neutral50}"
+                                BorderColor="Transparent"
+                                CornerRadius="10000"
+                                WidthRequest="60"
+                                HeightRequest="60"
+                                Padding="16">
+                            <Image>
+                                <Image.Source>
+                                    <FontImageSource 
+                                                FontFamily="fontello"
+                                                Glyph="&#xf056;"
+                                                Size="100"
+                                                Color="{StaticResource clr-primary900}"
+                                            />
+                                </Image.Source>
+                            </Image>
+                        </Frame>
+
+                        <Frame
+                                BackgroundColor="{StaticResource clr-neutral50}"
+                                WidthRequest="60" HeightRequest="60"
+                                CornerRadius="10000"
+                                Padding="16"
+                                BorderColor="Transparent">
+
+                            <Image >
+                                <Image.Source>
+                                    <FontImageSource 
+                                            FontFamily="fonticons"
+                                            Glyph="&#xf31e;"
+                                            Size="100"
+                                                
+                                            Color="HotPink"
+                                                />
+                                </Image.Source>
+                            </Image>
+                        </Frame>
+                    </HorizontalStackLayout>
+                </VerticalStackLayout>
+                    
+                </Frame>
+
+
+                <Frame
+                    Margin="0,40,0,0"
+                    BackgroundColor="{StaticResource clr-neutral100}"
+                    Padding="25">
+                    
+                    <VerticalStackLayout>
+                        <Label Text="About"
+                               FontFamily="delight-semibold"
+                               FontSize="16"/>
+                        <VerticalStackLayout
+                            Margin="20,0,0,0"
+                            Spacing="10">
+                            <Label 
+                                Text="aspiring frontend developer who enjoys building web interfaces that are simple, functional, and easy to use. I like working with JavaScript, SCSS, and React," 
+                                Margin="0,14,0,0"
+                                FontFamily="delight-regular"
+                                LineHeight="1.1"
+                                TextColor="{StaticResource clr-neutral600}"/>
+                        </VerticalStackLayout>
+                    </VerticalStackLayout>               
+                </Frame>
+                
+            </VerticalStackLayout>
+
+
+        
+        </Grid>
+</ContentPage>
